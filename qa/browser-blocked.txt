@@ -1,0 +1,1 @@
+Local Chromium: page.goto(localhost) failed with net::ERR_BLOCKED_BY_ADMINISTRATOR. No E2E cases completed locally. See Browser acceptance checks workflow for remote execution.

@@ -1,0 +1,284 @@
+
+> lumina-uni@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: Catalog: 30 courses, 8 published, 24 standard stations, 46 questions, 15 questions per assessment
+ok 1 - Catalog: 30 courses, 8 published, 24 standard stations, 46 questions, 15 questions per assessment
+  ---
+  duration_ms: 2.985612
+  type: 'test'
+  ...
+# Subtest: Authentication, invalid credentials and role boundaries
+ok 2 - Authentication, invalid credentials and role boundaries
+  ---
+  duration_ms: 72.044392
+  type: 'test'
+  ...
+# Subtest: Issue account -> mandatory password change -> old password invalid -> login new password
+ok 3 - Issue account -> mandatory password change -> old password invalid -> login new password
+  ---
+  duration_ms: 237.336146
+  type: 'test'
+  ...
+# Subtest: Lock invalidates active session, unlock does not restore revoked session
+ok 4 - Lock invalidates active session, unlock does not restore revoked session
+  ---
+  duration_ms: 100.915127
+  type: 'test'
+  ...
+# Subtest: Reset preserves lock, increments password version
+ok 5 - Reset preserves lock, increments password version
+  ---
+  duration_ms: 86.393222
+  type: 'test'
+  ...
+# Subtest: Recovery checks OTP, Admin MFA and old credential invalidation
+ok 6 - Recovery checks OTP, Admin MFA and old credential invalidation
+  ---
+  duration_ms: 81.947012
+  type: 'test'
+  ...
+# Subtest: CSV validation catches duplicate rows and invalid domain; imports valid only
+ok 7 - CSV validation catches duplicate rows and invalid domain; imports valid only
+  ---
+  duration_ms: 58.747706
+  type: 'test'
+  ...
+# Subtest: HK1 and HK3 independent, no official semester change, no heart loss
+ok 8 - HK1 and HK3 independent, no official semester change, no heart loss
+  ---
+  duration_ms: 62.098418
+  type: 'test'
+  ...
+# Subtest: Assessment requires all 15, resume saved index and answers, no double award
+ok 9 - Assessment requires all 15, resume saved index and answers, no double award
+  ---
+  duration_ms: 101.830763
+  type: 'test'
+  ...
+# Subtest: Unavailable semester cannot generate ungrounded questions
+ok 10 - Unavailable semester cannot generate ungrounded questions
+  ---
+  duration_ms: 29.865216
+  type: 'test'
+  ...
+# Subtest: Advice chooses weaker unfinished course using normalized score
+ok 11 - Advice chooses weaker unfinished course using normalized score
+  ---
+  duration_ms: 41.649598
+  type: 'test'
+  ...
+# Subtest: Standard station requires assessment and prerequisite
+ok 12 - Standard station requires assessment and prerequisite
+  ---
+  duration_ms: 46.505985
+  type: 'test'
+  ...
+# Subtest: Station reward credited once; replay does not duplicate
+ok 13 - Station reward credited once; replay does not duplicate
+  ---
+  duration_ms: 44.729872
+  type: 'test'
+  ...
+# Subtest: Wrong answer decrements Tim only once; abandoned attempt does not refund
+ok 14 - Wrong answer decrements Tim only once; abandoned attempt does not refund
+  ---
+  duration_ms: 41.931774
+  type: 'test'
+  ...
+# Subtest: Normal suspension permits existing attempt but blocks new attempts
+ok 15 - Normal suspension permits existing attempt but blocks new attempts
+  ---
+  duration_ms: 104.332324
+  type: 'test'
+  ...
+# Subtest: Emergency revoke blocks active attempt and completion
+ok 16 - Emergency revoke blocks active attempt and completion
+  ---
+  duration_ms: 96.60016
+  type: 'test'
+  ...
+# Subtest: Locked account cannot submit active station, no XP mutation
+ok 17 - Locked account cannot submit active station, no XP mutation
+  ---
+  duration_ms: 71.84345
+  type: 'test'
+  ...
+# Subtest: DA205 multi-format questions use same reward and completion model
+ok 18 - DA205 multi-format questions use same reward and completion model
+  ---
+  duration_ms: 55.015963
+  type: 'test'
+  ...
+# Subtest: Error review restores one heart once; restore balance nonnegative
+ok 19 - Error review restores one heart once; restore balance nonnegative
+  ---
+  duration_ms: 41.326542
+  type: 'test'
+  ...
+# Subtest: Daily XP rollover separate from cumulative, missions claim once
+ok 20 - Daily XP rollover separate from cumulative, missions claim once
+  ---
+  duration_ms: 48.199614
+  type: 'test'
+  ...
+# Subtest: Chest unlocked at station 2 and cannot claim twice
+ok 21 - Chest unlocked at station 2 and cannot claim twice
+  ---
+  duration_ms: 52.570383
+  type: 'test'
+  ...
+# Subtest: Knowledge draft is independent of published snapshot; compare and revoke preserve history
+ok 22 - Knowledge draft is independent of published snapshot; compare and revoke preserve history
+  ---
+  duration_ms: 31.910682
+  type: 'test'
+  ...
+# Subtest: Knowledge rejects wrong scope, wrong role and invalid extension
+ok 23 - Knowledge rejects wrong scope, wrong role and invalid extension
+  ---
+  duration_ms: 55.336052
+  type: 'test'
+  ...
+# Subtest: Existing attempt preserves supplement and question versions after publication
+ok 24 - Existing attempt preserves supplement and question versions after publication
+  ---
+  duration_ms: 136.88884
+  type: 'test'
+  ...
+# Subtest: Chat isolates draft by course and station; send creates unread and scoped thread
+ok 25 - Chat isolates draft by course and station; send creates unread and scoped thread
+  ---
+  duration_ms: 88.354157
+  type: 'test'
+  ...
+# Subtest: Admin cannot read private threads; reassignment removes old lecturer access
+ok 26 - Admin cannot read private threads; reassignment removes old lecturer access
+  ---
+  duration_ms: 115.368012
+  type: 'test'
+  ...
+# Subtest: Proposal requires roles, rejected can resubmit, approval never changes standard frame
+ok 27 - Proposal requires roles, rejected can resubmit, approval never changes standard frame
+  ---
+  duration_ms: 115.837925
+  type: 'test'
+  ...
+# Subtest: Framework validates prerequisite cycles and publication readiness
+ok 28 - Framework validates prerequisite cycles and publication readiness
+  ---
+  duration_ms: 29.686254
+  type: 'test'
+  ...
+# Subtest: Draft question version must be validated, no duplicate stems
+ok 29 - Draft question version must be validated, no duplicate stems
+  ---
+  duration_ms: 30.669149
+  type: 'test'
+  ...
+# Subtest: Policy validation, no negative reward, max Tim clamps, no direct secret key
+ok 30 - Policy validation, no negative reward, max Tim clamps, no direct secret key
+  ---
+  duration_ms: 31.99514
+  type: 'test'
+  ...
+# Subtest: Major reference guard and edit preserve history
+ok 31 - Major reference guard and edit preserve history
+  ---
+  duration_ms: 29.095478
+  type: 'test'
+  ...
+# Subtest: File rules: knowledge PDF/DOCX only, chat accepts supported images
+ok 32 - File rules: knowledge PDF/DOCX only, chat accepts supported images
+  ---
+  duration_ms: 0.22767
+  type: 'test'
+  ...
+# Subtest: Course/major guard after transfer; no mutation of old record
+ok 33 - Course/major guard after transfer; no mutation of old record
+  ---
+  duration_ms: 104.641418
+  type: 'test'
+  ...
+# Subtest: Login renders role demo entries and credentials form
+ok 34 - Login renders role demo entries and credentials form
+  ---
+  duration_ms: 2.458287
+  type: 'test'
+  ...
+# Subtest: Student main screens and HK switch render
+ok 35 - Student main screens and HK switch render
+  ---
+  duration_ms: 60.007554
+  type: 'test'
+  ...
+# Subtest: Assessment active and completed render 15 questions / review
+ok 36 - Assessment active and completed render 15 questions / review
+  ---
+  duration_ms: 21.284295
+  type: 'test'
+  ...
+# Subtest: Course route, active station, checked answer and completion render
+ok 37 - Course route, active station, checked answer and completion render
+  ---
+  duration_ms: 10.810701
+  type: 'test'
+  ...
+# Subtest: Learner errors, notes and tutor source render
+ok 38 - Learner errors, notes and tutor source render
+  ---
+  duration_ms: 8.704392
+  type: 'test'
+  ...
+# Subtest: Student chat draft and message render; escaped user input
+ok 39 - Student chat draft and message render; escaped user input
+  ---
+  duration_ms: 8.357458
+  type: 'test'
+  ...
+# Subtest: DA205 order and fill render with distinct input controls
+ok 40 - DA205 order and fill render with distinct input controls
+  ---
+  duration_ms: 55.487205
+  type: 'test'
+  ...
+# Subtest: Lecturer dashboard, notification, scoped knowledge editor and comparison
+ok 41 - Lecturer dashboard, notification, scoped knowledge editor and comparison
+  ---
+  duration_ms: 42.389479
+  type: 'test'
+  ...
+# Subtest: Lecturer inbox, chat and proposal states render
+ok 42 - Lecturer inbox, chat and proposal states render
+  ---
+  duration_ms: 7.46452
+  type: 'test'
+  ...
+# Subtest: Admin all management sections render; no private message leaked
+ok 43 - Admin all management sections render; no private message leaked
+  ---
+  duration_ms: 59.816408
+  type: 'test'
+  ...
+# Subtest: Admin route guard blocks learner and lecturer pages
+ok 44 - Admin route guard blocks learner and lecturer pages
+  ---
+  duration_ms: 3.731826
+  type: 'test'
+  ...
+# Subtest: New account route forced to password page
+ok 45 - New account route forced to password page
+  ---
+  duration_ms: 57.105974
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2484.745075
