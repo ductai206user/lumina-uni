@@ -25,12 +25,12 @@ with sync_playwright() as p:
     def check(label,fn):
         fn();passed.append(label);print('PASS',label,flush=True)
     def login(email,password='Lumina@123'):
-        field('email',email);field('password',password);click('Đăng nhập');expect(page.locator('h1')).not_to_have_text('Chào mừng bạn!')
+        field('email',email);field('password',password);click('Đăng nhập');expect(page.get_by_role('heading',name='Chào mừng bạn!',exact=True)).to_have_count(0)
     def logout():
         if btn('Thoát').count(): click('Thoát')
         else: click('Đăng xuất')
         expect(page.locator('h1')).to_have_text('Chào mừng bạn!')
-    def assert_title(title): expect(page.locator('h1')).to_have_text(title)
+    def assert_title(title): expect(page.get_by_role('heading',name=title,exact=True)).to_be_visible()
     def assessment(h):
         page.locator('[name=semester]').select_option(str(h));click('Bắt đầu đánh giá');expect(btn('Nộp bài đánh giá')).to_be_disabled()
         page.locator('button[data-action=assessmentAnswer]').first.click();click('Câu tiếp');click('Tạm dừng');click('Tiếp tục đánh giá');expect(page.get_by_text('Đã trả lời 1/15 · Câu 2/15')).to_be_visible()
